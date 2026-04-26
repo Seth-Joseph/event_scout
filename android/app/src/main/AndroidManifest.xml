@@ -32,7 +32,7 @@
 
         <meta-data
                 android:name="com.google.android.geo.API_KEY"
-                android:value="AIzaSyBKwMpUNq9_kLxDewVJYE_4C3f-of3Orm0"
+                android:value="${mapsApiKey}"
             />
 
         <!-- Don't delete the meta-data below.

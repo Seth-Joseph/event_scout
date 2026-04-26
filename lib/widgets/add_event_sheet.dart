@@ -139,8 +139,8 @@ class _AddEventScreenState extends State<AddEventScreen> {
 
     try{
       final model = GenerativeModel(
-        model: 'gemini-2.5-flash-lite',
-        apiKey: 'AIzaSyBJukPcgO41QOm63MCeil52zNYDzUvJOaM',
+        model: dotenv.get("GAI_MODEL"),
+        apiKey: dotenv.get("GAI_KEY"),
       );
 
       final imageBytes = await image.readAsBytes();
@@ -279,7 +279,7 @@ class _AddEventScreenState extends State<AddEventScreen> {
             GooglePlaceAutoCompleteTextField(
               focusNode: _locationFocus,
               textEditingController: _locationController,
-              googleAPIKey: "AIzaSyBc52MetKy-DbP1n9HWyduqir5NLy5IPGk",
+              googleAPIKey: dotenv.get("GMAP_KEY"),
               inputDecoration: _buildInputDecoration("Where in Adelaide?", Icons.location_on),
               debounceTime: 800,
               countries: ["au"],
